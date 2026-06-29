@@ -1,0 +1,63 @@
+.language-selector {
+  background: white;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.selector-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.selector-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.language-btn {
+  padding: 11px 14px;
+  border: 2px solid #e5e7eb;
+  border-radius: 10px;
+  background: white;
+  color: #333;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  touch-action: manipulation;
+  letter-spacing: 0.2px;
+}
+
+.language-btn:active {
+  transform: scale(0.96);
+}
+
+.language-btn.active {
+  border-color: #667eea;
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.08) 0%, rgba(118, 75, 162, 0.08) 100%);
+  color: #667eea;
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .language-selector {
+    padding: 10px;
+  }
+
+  .language-btn {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .selector-label {
+    font-size: 11px;
+    margin-bottom: 6px;
+  }
+}

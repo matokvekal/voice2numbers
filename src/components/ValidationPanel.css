@@ -1,0 +1,248 @@
+.validation-panel {
+  background: white;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.validation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.validation-header h3 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: #333;
+}
+
+.help-btn {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  border: none;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 700;
+  color: #666;
+  transition: all 0.2s ease;
+}
+
+.help-btn:active {
+  background: #d1d5db;
+  transform: scale(0.95);
+}
+
+.validation-help {
+  background: #eff6ff;
+  border-left: 3px solid #3b82f6;
+  padding: 8px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  font-size: 11px;
+  color: #1e40af;
+  line-height: 1.4;
+}
+
+.validation-help p {
+  margin: 0;
+}
+
+.validation-checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+  touch-action: manipulation;
+}
+
+.checkbox-input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #667eea;
+}
+
+.checkbox-text {
+  font-size: 12px;
+  font-weight: 500;
+  color: #333;
+}
+
+.validation-list-section {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.list-input-label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.list-input-group {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.list-input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 12px;
+  font-family: monospace;
+  transition: all 0.2s ease;
+}
+
+.list-input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.1);
+}
+
+.btn-add-to-list {
+  padding: 8px 12px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn-add-to-list:active {
+  background: #5568d3;
+  transform: scale(0.96);
+}
+
+.list-display {
+  background: white;
+  border-radius: 6px;
+  padding: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #666;
+}
+
+.btn-clear-list {
+  padding: 4px 8px;
+  background: #f87171;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-clear-list:active {
+  background: #ef4444;
+  transform: scale(0.95);
+}
+
+.numbers-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.number-tag {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #dbeafe;
+  border: 1px solid #93c5fd;
+  border-radius: 12px;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #1e40af;
+}
+
+.btn-remove-tag {
+  width: 16px;
+  height: 16px;
+  border: none;
+  background: transparent;
+  color: #1e40af;
+  cursor: pointer;
+  padding: 0;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.7;
+  transition: all 0.2s ease;
+}
+
+.btn-remove-tag:hover {
+  opacity: 1;
+}
+
+.btn-remove-tag:active {
+  transform: scale(0.9);
+}
+
+.empty-list {
+  text-align: center;
+  padding: 8px;
+  font-size: 11px;
+  color: #999;
+  font-style: italic;
+}
+
+/* Mobile optimization */
+@media (max-width: 600px) {
+  .validation-panel {
+    padding: 10px;
+  }
+
+  .validation-header h3 {
+    font-size: 12px;
+  }
+
+  .list-input {
+    font-size: 11px;
+  }
+
+  .numbers-grid {
+    gap: 4px;
+  }
+
+  .number-tag {
+    font-size: 10px;
+    padding: 3px 6px;
+  }
+}
